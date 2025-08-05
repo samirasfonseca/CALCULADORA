@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Remove margem padrão */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Estilo do vídeo de fundo */
+#video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+/* Conteúdo que aparece sobre o vídeo */
+
+
+
+body {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3em;
+  
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+  z-index: 0;
+}
+#calc, 
+#operations ,
+#previous-operation, 
+#current-operation, 
+#buttons-container{
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  font-family: sans-serif;
+}
+#calc {
+    border-radius: 20px;
+    border: #ffbe0b dashed 0.2rem;
+  width: 400px;
+  padding: 0.5em;
+  background-color: #03045e;
+  color: #fdf0d5;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 4px 5px #f8fc0380;
+}
+
+#calc h3 {
+  font-size: 1em;
+  font-weight: 300;
+  color: #e0aaff;
+}
+
+#operations {
+  text-align: right;
+}
+
+#previous-operation {
+  color: #fdf0d5;
+  padding: 0.2em;
+  overflow-wrap: break-word;
+  min-height: 1.6em;
+}
+
+#current-operation {
+  min-height: 1.6em;
+  font-size: 3em;
+  font-weight: 700;
+  padding: 0.2em;
+  overflow-wrap: break-word;
+  text-shadow: 0 0 8px #cc025d;
+}
+
+
+
+#buttons-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 3px;
+}
+
+#buttons-container button {
+  transition: all 0.3s ease-in-out;
+}
+
+#buttons-container button:active {
+  transform: scale(0.95);
+  box-shadow: inset 2px 2px 4px #00000066;
+}
+
+#buttons-container button {
+  border: 1px solid transparent;
+  border-radius: 0;
+  height: 4em;
+  font-size: 1.2em;
+  font-weight: 600;
+  background-color: #ff006e;
+  cursor: pointer;
+  border-radius: 10px;
+  border: #ffc8dd solid 2px;
+  box-shadow: 10px 7px 5px #00000086;
+}
+
+#buttons-container .number {
+  background-color: #fb5607;
+}
+
+#buttons-container button:hover {
+  background-color: #a5be00;
+  border-color: #5c8001;
+}
+
+#buttons-container #equal-btn {
+  grid-column: span 2;
+  background-color: #ffbe0b;
+}
+
+#buttons-container #equal-btn:hover {
+  grid-column: span 2;
+  background-color: #ff0000;
+}
